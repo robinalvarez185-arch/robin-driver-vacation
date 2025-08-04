@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robin Driver Vacation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fbeaea;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .card {
+      background-color: #ffffff;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 90%;
+      max-width: 500px;
+      border: 2px solid #e74c3c;
+    }
+    h1 {
+      color: #e74c3c;
+    }
+    p, ul {
+      color: #c0392b;
+    }
+    button {
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #c0392b;
+    }
+    ul {
+      text-align: left;
+      padding-left: 1.5rem;
+      margin-top: 1rem;
+    }
+    img {
+      margin-top: 1.5rem;
+      width: 100%;
+      border-radius: 0.5rem;
+    }
+    .whatsapp {
+      margin-top: 1.5rem;
+    }
+    .whatsapp a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .whatsapp a:hover {
+      background-color: #1ebe5d;
+    }
+    .whatsapp-icon {
+      width: 24px;
+      height: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Robin Driver Vacation</h1>
+    <p>This is a simple web page created with HTML, CSS, and JavaScript.</p>
+    <p>We offer private transportation services in beautiful <strong>Cancún, México</strong>.</p>
+    <h2>Transportation Services:</h2>
+    <ul>
+      <li>Airport transfers</li>
+      <li>Private driver rental by day</li>
+      <li>Custom tourist routes</li>
+      <li>Executive transportation</li>
+      <li>Special event transfers</li>
+    </ul>
+    <button onclick="greet()">Click to Greet</button>
+    <img src="https://cdn.motor1.com/images/mgl/BXQ0xA/s3/2025-nissan-versa-rendering.jpg" alt="2025 Cobalt Blue Nissan Versa">
+    <div class="whatsapp">
+      <a href="https://wa.me/529981318680" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+        Contact us on WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function greet() {
+      alert("Hello! Thank you for visiting Robin Driver Vacation.");
+    }
+  </script>
+</body>
+</html>
